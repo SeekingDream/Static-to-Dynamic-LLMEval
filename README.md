@@ -248,6 +248,7 @@ on Large Language Models
 - MMLU-CF: A Contamination-free Multi-task Language Understanding
 Benchmark
 , <ins>EMNLP, 2024</ins> [[Paper](https://arxiv.org/pdf/2412.15194)] [[Code](https://github.com/microsoft/MMLU-CF)]
+- Adversarial Math Word Problem Generation, <ins>EMNLP Findings, 2024</ins> [[Paper](https://aclanthology.org/2024.findings-emnlp.292.pdf)] [[Code](https://github.com/ruoyuxie/adversarial_mwps_generation)]
 ##### Table-Based
 - S3Eval: A Synthetic, Scalable, Systematic Evaluation Suite for
 Large Language Models
